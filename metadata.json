@@ -1,0 +1,6 @@
+{
+  "name": "Fashion Flow AI",
+  "description": "Master fashion graphics, apparel visualization, 10-page garment tech packs, and technical production documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
